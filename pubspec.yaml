@@ -1,0 +1,55 @@
+name: ims
+description: Professional inventory management for home & business — bold, fast, offline-first.
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Local database ──────────────────────────────────────────
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # ── State management ────────────────────────────────────────
+  get: ^4.7.3
+
+  # ── Photo capture ───────────────────────────────────────────
+  image_picker: ^1.0.7
+  permission_handler: ^11.3.0
+
+  # ── Barcode scanning ────────────────────────────────────────
+  mobile_scanner: ^4.0.0
+
+  # ── UI ──────────────────────────────────────────────────────
+  flutter_staggered_grid_view: ^0.7.0
+  shimmer: ^3.0.0
+
+  # ── Utils ───────────────────────────────────────────────────
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+
+  # ── App review ──────────────────────────────────────────────
+  in_app_review: ^2.0.9
+
+  # ── Icons & fonts ───────────────────────────────────────────
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+  fonts:
+    - family: Sora
+      fonts:
+        - asset: assets/fonts/Sora-VariableFont.ttf
