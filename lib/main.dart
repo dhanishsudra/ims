@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
+import 'package:ims/binding/main_navigation_binding.dart';
+import 'package:ims/routes/app_pages.dart';
+import 'package:ims/routes/app_routes.dart';
 import 'package:ims/theme/app_theme.dart';
 void main() {
   runApp(const MyApp());
@@ -21,8 +24,9 @@ class MyApp extends StatelessWidget {
       title: 'Inventra',
       theme: AppTheme.dark,
       debugShowCheckedModeBanner: false,
-      // initialRoute:,
-      // getPages: ,
+      initialBinding: MainNavigationBinding(),
+      initialRoute: AppRoutes.mainNavigation,
+      getPages: AppPages.pages,
     );
   }
 }
